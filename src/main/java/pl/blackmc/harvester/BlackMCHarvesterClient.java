@@ -62,7 +62,7 @@ public class BlackMCHarvesterClient implements ClientModInitializer {
             }
             scanCooldown = 0;
 
-            BlockPos target = findNearestMatureWart(client.world, client.player.getBlockPos(), client.player.getPos());
+            BlockPos target = findNearestMatureWart(client.world, client.player.getBlockPos(),client.player.getEntityPos());
             if (target != null) {
                 breakingTarget = target;
                 client.interactionManager.attackBlock(target, Direction.UP);
@@ -100,3 +100,5 @@ public class BlackMCHarvesterClient implements ClientModInitializer {
                 && state.get(NetherWartBlock.AGE) == NetherWartBlock.MAX_AGE;
     }
 }
+
+
