@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "blackmc_harvester",
+  "version": "${version}",
+  "name": "BlackMC Harvester",
+  "description": "Helper mod scaffold for Nether Wart farms. No automatic movement or block breaking is enabled yet.",
+  "authors": ["BlackMC Harvester contributors"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.blackmc.harvester.BlackMCHarvesterClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
