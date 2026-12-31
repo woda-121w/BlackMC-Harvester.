@@ -1,25 +1,16 @@
-# BlackMC Harvester — baza projektu
+# BlackMC Harvester 1.2.0
 
-Projekt startowy moda Fabric dla Minecraft Java 1.21.11.
+Client-side Fabric mod for Minecraft 1.21.11.
 
-## Co działa w tej wersji
-- Rejestruje klawisz `H`.
-- `H` włącza/wyłącza tryb pomocniczy i pokazuje komunikat na ekranie.
+## Controls
+- Press **H** to enable or disable automatic harvesting.
+- When enabled, the mod searches a small area around the player for mature Nether Wart and starts normal client block-breaking on the nearest plant within reach.
 
-## Czego jeszcze NIE robi
-Ta wersja nie chodzi po farmie, nie niszczy bloków, nie podnosi przedmiotów i nie sadzi brodawek. To celowo tylko kompilowalna baza do dalszego rozwijania i testowania. Nie obchodzi antycheata ani zabezpieczeń serwera.
+## Current limitations
+- It does not walk around the farm.
+- It does not replant Nether Wart.
+- It only targets mature Nether Wart within normal reach of the player.
+- It does not bypass server protections or anti-cheat. The server must allow this interaction; stop using it if the server disallows automation.
 
-## Wymagania
-- Java 21
-- Gradle 8.14 lub nowszy zgodny z użytym Loom
-- Minecraft 1.21.11
-- Fabric Loader 0.18.1
-
-## Budowanie lokalnie
-Uruchom w katalogu projektu:
-`gradle build`
-
-Gotowy plik JAR powinien znaleźć się w `build/libs/`.
-
-## Uwaga
-Przed użyciem na BlackMC upewnij się, że administracja dopuszcza konkretny sposób automatyzacji. Zgoda na sam mod nie musi oznaczać zgody na każdą funkcję.
+## Build
+GitHub Actions builds the JAR on every push. Download the `blackmc-harvester` artifact from the successful workflow run.

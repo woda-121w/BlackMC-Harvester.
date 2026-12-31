@@ -3,13 +3,11 @@
   "id": "blackmc_harvester",
   "version": "${version}",
   "name": "BlackMC Harvester",
-  "description": "Helper mod scaffold for Nether Wart farms. No automatic movement or block breaking is enabled yet.",
-  "authors": ["BlackMC Harvester contributors"],
+  "description": "Client-side Nether Wart helper: detects and harvests mature plants near the player while enabled.",
+  "authors": ["BlackMC Harvester"],
   "environment": "client",
   "entrypoints": {
-    "client": [
-      "pl.blackmc.harvester.BlackMCHarvesterClient"
-    ]
+    "client": ["pl.blackmc.harvester.BlackMCHarvesterClient"]
   },
   "depends": {
     "fabricloader": ">=0.18.1",
